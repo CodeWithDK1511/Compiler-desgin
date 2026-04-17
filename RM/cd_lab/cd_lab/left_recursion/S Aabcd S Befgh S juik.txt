@@ -1,0 +1,26 @@
+S ----> Aabcd
+S ----> Befgh
+S ----> juik
+A ----> Smj
+A ----> klo
+B ----> Spol
+B ----> tyu
+
+
+S ----> Aabcd
+S ----> Befgh
+S ----> juik
+A ----> Aabcdmj | Befghmj | juikmj
+A ----> klo
+B ----> Aabcdpol | Befghpol | juikpol
+B ----> tyu
+
+
+S ----> Aabcd
+S ----> Befgh
+S ----> juik
+A ----> Aabcdmj | Befghmj | juikmj
+A ----> klo
+B ----> Befghpol | juikpol
+B ----> tyu
+B ----> Aabcdmj | 

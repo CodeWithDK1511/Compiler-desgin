@@ -1,0 +1,28 @@
+list_of_keywords
+total_keywords
+main
+word
+output_word
+*fptr1
+name
+printf
+scanf
+fopen
+i
+c
+fgetc
+while
+while
+printf
+fgetc
+if
+fgetc
+while
+//		printf
+fgetc
+printf
+fgetc
+if
+		exit
+fgetc
+fclose
